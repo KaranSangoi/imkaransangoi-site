@@ -79,9 +79,9 @@ const faqs = [
 ];
 
 const testimonials = [
-  ["Add a real client quote here — something specific about the result, like calls booked or time saved.", "Client Name", "Owner, Pest Control Co.", "CN"],
-  ["Swap this placeholder for feedback from an actual HVAC or moving client once you have it.", "Client Name", "Owner, HVAC Co.", "CN"],
-  ["A short, specific testimonial builds more trust than a long generic one — keep it concrete.", "Client Name", "Owner, Moving Co.", "CN"],
+  ["Karan is extremely professional in his way of working.", "Saloni", "Happy Invites Video Invitation", "S"],
+  ["Karan Sangoi is a great guide to build any kind of websites who supported me in my tough times.", "Dhivya", "Lime Fresh", "D"],
+  ["Karan is a one-stop destination for me for all of my concerns related to website issues as well as graphic design.", "Abinay Mandla", "Client testimonial", "AM"],
 ];
 
 const pricing = [
@@ -158,12 +158,12 @@ export default function Home() {
             <span style={{ fontSize: 10, letterSpacing: "0.18em", color: "#9aa4b2", textTransform: "uppercase", marginTop: 2 }}>Independent Developer</span>
           </div>
           <nav className="dc-nav" style={{ display: "flex", alignItems: "center", flexWrap: "wrap", gap: "clamp(14px,2.5vw,36px)" }}>
-            <a className="navlink" href="#work" style={{ color: "#e5e2da", fontSize: 14, fontWeight: 500 }}>Examples</a>
+            <a className="navlink" href="#selected-work" style={{ color: "#e5e2da", fontSize: 14, fontWeight: 500 }}>Work</a>
             <a className="navlink" href="#steps" style={{ color: "#e5e2da", fontSize: 14, fontWeight: 500 }}>How It Works</a>
             <a className="navlink" href="#software" style={{ color: "#e5e2da", fontSize: 14, fontWeight: 500 }}>Software</a>
             <a className="navlink" href="#about" style={{ color: "#e5e2da", fontSize: 14, fontWeight: 500 }}>About</a>
             <a className="navlink" href="#faq" style={{ color: "#e5e2da", fontSize: 14, fontWeight: 500 }}>FAQ</a>
-            <Link href="/websites" style={{ background: GOLD, color: "#0b0e14", padding: "11px 22px", borderRadius: 3, fontSize: 13, fontWeight: 700, letterSpacing: "0.02em" }}>Complete My Website</Link>
+            <Link href="/websites" style={{ background: GOLD, color: "#0b0e14", padding: "11px 22px", borderRadius: 3, fontSize: 13, fontWeight: 700, letterSpacing: "0.02em" }}>Explore website services</Link>
           </nav>
         </header>
 
@@ -173,20 +173,20 @@ export default function Home() {
           <div style={{ position: "relative", zIndex: 1, animation: "fadeUp 0.8s ease both" }}>
             <div style={{ display: "inline-flex", alignItems: "center", gap: 8, border: "1px solid rgba(201,162,75,0.4)", borderRadius: 999, padding: "7px 16px", marginBottom: 28 }}>
               <span style={{ width: 6, height: 6, borderRadius: "50%", background: GOLD }} />
-              <span style={{ fontSize: 12, letterSpacing: "0.06em", color: "#e0c27a" }}>Received a website preview from me? Start here.</span>
+              <span style={{ fontSize: 12, letterSpacing: "0.06em", color: "#e0c27a" }}>Independent technology and development partner</span>
             </div>
             <h1 style={{ fontFamily: DISPLAY, fontSize: "clamp(32px,5.5vw,54px)", lineHeight: 1.12, fontWeight: 500, margin: "0 0 26px", color: "#f7f5f0" }}>
-              {"Your new website is already built. "}
-              <em style={{ fontStyle: "italic", color: GOLD }}>{"Let's make it yours."}</em>
+              {"Build better products. Automate work. "}
+              <em style={{ fontStyle: "italic", color: GOLD }}>{"Grow smarter."}</em>
             </h1>
             <p style={{ fontSize: 18, lineHeight: 1.6, color: "#b7bcc4", maxWidth: 520, margin: "0 0 32px" }}>
-              {"You've seen the preview. In 48 hours it can carry your real photos, your services, your phone number and your own domain — and start bringing you customers."}
+              {"I help businesses and founders build useful websites, SaaS products and AI automations, improve customer journeys and make better use of existing advertising spend."}
             </p>
             <div style={{ display: "flex", alignItems: "center", gap: 20, marginBottom: 14, flexWrap: "wrap" }}>
-              <Link href="/websites" style={{ background: GOLD, color: "#0b0e14", padding: "16px 30px", borderRadius: 3, fontSize: 15, fontWeight: 700 }}>Complete My Website</Link>
-              <a href="#work" style={{ color: "#f5f3ee", fontSize: 15, fontWeight: 600, borderBottom: "1px solid rgba(255,255,255,0.3)", paddingBottom: 3 }}>{"I'm new here — show me examples"}</a>
+              <Link href="/websites" style={{ background: GOLD, color: "#0b0e14", padding: "16px 30px", borderRadius: 3, fontSize: 15, fontWeight: 700 }}>Explore website services</Link>
+              <a href="#selected-work" style={{ color: "#f5f3ee", fontSize: 15, fontWeight: 600, borderBottom: "1px solid rgba(255,255,255,0.3)", paddingBottom: 3 }}>{"See examples"}</a>
             </div>
-            <p style={{ fontSize: 13, color: "#e0c27a", margin: "0 0 40px", maxWidth: 480 }}>Your preview stays live for 7 days. After that, it expires.</p>
+            <p style={{ fontSize: 13, color: "#e0c27a", margin: "0 0 40px", maxWidth: 480 }}>Working demonstrations where practical. Clear scope and measurable outcomes.</p>
             <div style={{ display: "flex", gap: 16, flexWrap: "wrap", borderTop: "1px solid rgba(255,255,255,0.08)", paddingTop: 28 }}>
               <span style={chip}>48-Hour Website Activation</span>
               <span style={chip}>Fixed One-Time Pricing</span>
@@ -198,13 +198,13 @@ export default function Home() {
             <div style={{ borderRadius: 10, overflow: "hidden", border: "1px solid rgba(255,255,255,0.1)", background: "#12161f", boxShadow: "0 40px 80px -20px rgba(0,0,0,0.6)" }}>
               <div style={browserBar}>
                 <span style={dot("#e05c4a")} /><span style={dot("#e0b04a")} /><span style={dot("#4ae08c")} />
-                <span style={{ marginLeft: 12, fontSize: 12, color: "#6d7280", background: "#0e121a", padding: "4px 14px", borderRadius: 4 }}>your-business-preview.com</span>
+                <span style={{ marginLeft: 12, fontSize: 12, color: "#6d7280", background: "#0e121a", padding: "4px 14px", borderRadius: 4 }}>Solution concept</span>
               </div>
-              <Slot caption="Your website preview" height={460} />
+              <Slot caption="Website and software concept" height={460} />
             </div>
             <div style={{ marginTop: -24, marginLeft: 24, position: "relative", zIndex: 2, display: "inline-block", background: "#171c28", border: "1px solid rgba(201,162,75,0.35)", borderRadius: 8, padding: "14px 20px", boxShadow: "0 20px 40px rgba(0,0,0,0.5)" }}>
-              <div style={{ fontSize: 12, color: "#8b909a", marginBottom: 4 }}>Preview status</div>
-              <div style={{ fontFamily: DISPLAY, fontSize: 18, color: GOLD }}>Active — reserved for 7 days</div>
+              <div style={{ fontSize: 12, color: "#8b909a", marginBottom: 4 }}>Working approach</div>
+              <div style={{ fontFamily: DISPLAY, fontSize: 18, color: GOLD }}>Demonstrate before commitment</div>
             </div>
           </div>
         </section>
@@ -212,7 +212,7 @@ export default function Home() {
         {/* TRUST BAR */}
         <section style={{ padding: "24px clamp(20px,5vw,48px)", borderTop: "1px solid rgba(255,255,255,0.08)", borderBottom: "1px solid rgba(255,255,255,0.08)", background: "#0e121a" }}>
           <div style={{ maxWidth: 1400, margin: "0 auto", display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: 24 }}>
-            <span style={{ fontSize: 12, letterSpacing: "0.1em", color: "#6d7280", textTransform: "uppercase" }}>Built for owners checking their preview is legit</span>
+            <span style={{ fontSize: 12, letterSpacing: "0.1em", color: "#6d7280", textTransform: "uppercase" }}>Direct founder involvement</span>
             <div style={{ display: "flex", gap: 32, flexWrap: "wrap" }}>
               <span style={{ fontSize: 13, color: "#b7bcc4" }}>🔒 Clear written scope every project</span>
               <span style={{ fontSize: 13, color: "#b7bcc4" }}>💳 Secure invoiced payments</span>
@@ -221,6 +221,9 @@ export default function Home() {
           </div>
         </section>
 
+        <section id="services" style={{padding:"64px 24px",maxWidth:1400,margin:"0 auto"}}><span style={eyebrow}>Services</span><h2 style={{fontFamily:DISPLAY,fontSize:"clamp(28px,4vw,40px)",margin:"14px 0 28px"}}>Choose the outcome you need.</h2><div className="three-grid" style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(240px,1fr))",gap:20}}>{[["Websites & growth","Improve the path from local search to enquiries, with focused landing pages and conversion measurement.","/websites"],["SaaS & MVPs","Build useful web applications, customer portals and a clearly scoped first product release.","/software"],["AI & automation","Connect tools, automate repetitive work and create practical business workflows.","/contact"]].map(([title,desc,href])=><article key={title} style={{background:"#12161f",border:"1px solid rgba(255,255,255,.12)",borderRadius:10,padding:26}}><h3 style={{color:GOLD,fontSize:22,marginBottom:12}}>{title}</h3><p style={{color:"#b7bcc4",lineHeight:1.7}}>{desc}</p><Link href={href} style={{display:"inline-block",marginTop:16,color:GOLD}}>Explore service →</Link></article>)}</div></section>
+        <section id="growth-pilot" style={{padding:"56px 24px",maxWidth:1400,margin:"0 auto"}}><div style={{background:"#171c28",border:"1px solid rgba(201,162,75,.35)",borderRadius:12,padding:"clamp(24px,5vw,48px)"}}><span style={eyebrow}>Selected businesses · Growth pilot</span><h2 style={{fontFamily:DISPLAY,fontSize:"clamp(28px,4vw,40px)",margin:"14px 0"}}>Make more of the advertising budget you already have.</h2><p style={{color:"#b7bcc4",lineHeight:1.7,maxWidth:800}}>We investigate local search demand and observable opportunities to improve your customer journey. For suitable businesses, we offer agreed landing page improvements and 30 days of management without agency fees, subject to account review and written scope. You pay your existing ad spend directly. No obligation to continue; specific results are not guaranteed.</p><Link href="/contact" style={{display:"inline-block",marginTop:24,background:GOLD,color:"#0b0e14",padding:"14px 24px",borderRadius:4,fontWeight:700}}>Ask about the pilot</Link></div></section>
+        <section id="selected-work" style={{padding:"56px 24px",maxWidth:1400,margin:"0 auto"}}><span style={eyebrow}>Selected work</span><h2 style={{fontFamily:DISPLAY,fontSize:"clamp(28px,4vw,40px)",margin:"14px 0 24px"}}>Real projects and practical experience.</h2><div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(240px,1fr))",gap:20}}>{[["PhysioSthanak","Live physiotherapy business website, treatment information and appointment enquiry journey.","https://physiosthanak.com/"],["btrU","Frontend development contribution to a healthcare AI product.","https://landing.btru.ai/"]].map(([title,desc,href])=><article key={title} style={{padding:26,border:"1px solid rgba(255,255,255,.12)",borderRadius:10,background:"#12161f"}}><h3 style={{fontSize:22,color:GOLD}}>{title}</h3><p style={{color:"#b7bcc4",margin:"12px 0"}}>{desc}</p><a href={href} style={{color:GOLD}}>View project →</a></article>)}</div></section>
         {/* WHAT IT DOES FOR YOU */}
         <section style={{ padding: "clamp(60px,10vw,120px) clamp(20px,5vw,48px)", maxWidth: 1400, margin: "0 auto" }}>
           <div style={{ maxWidth: 640, marginBottom: 56 }}>
@@ -355,8 +358,8 @@ export default function Home() {
           </div>
           <div>
             <span style={eyebrow}>About Karan</span>
-            <h2 style={{ fontFamily: DISPLAY, fontSize: "clamp(26px,3.5vw,36px)", fontWeight: 500, margin: "14px 0 22px", color: "#f7f5f0" }}>Yes, I&apos;m a real developer.</h2>
-            <p style={{ fontSize: 15.5, lineHeight: 1.7, color: "#b7bcc4", margin: "0 0 18px" }}>You got a working preview of your own website, unprompted, and Googled me before replying. Smart. I&apos;m an independent developer who builds websites and software for small businesses across the US — and every preview I send out is a real, working site, not a mockup.</p>
+            <h2 style={{ fontFamily: DISPLAY, fontSize: "clamp(26px,3.5vw,36px)", fontWeight: 500, margin: "14px 0 22px", color: "#f7f5f0" }}>Meet Karan Sangoi.</h2>
+            <p style={{ fontSize: 15.5, lineHeight: 1.7, color: "#b7bcc4", margin: "0 0 18px" }}>I&apos;m an independent developer based in India, working across websites, software products, frontend development and business automation. I focus on practical solutions, transparent scope and direct collaboration.</p>
             <p style={{ fontSize: 15.5, lineHeight: 1.7, color: "#b7bcc4", margin: "0 0 30px" }}>If you&apos;d rather see my face before deciding, I&apos;m always happy to hop on a short video call.</p>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(180px,1fr))", gap: 20 }}>
               {[["Written agreement", "Scope, timeline, and price fixed up front."], ["US-friendly hours", "I overlap with every US timezone."], ["Secure payments", "Invoiced. No wires, no crypto, no gift cards."], ["Free preview first", "You see the work before you pay anything."]].map((x) => (
@@ -374,7 +377,7 @@ export default function Home() {
           <div style={{ maxWidth: 1400, margin: "0 auto" }}>
             <div style={{ maxWidth: 640, marginBottom: 56 }}>
               <span style={eyebrow}>What clients say</span>
-              <h2 style={{ fontFamily: DISPLAY, fontSize: "clamp(28px,4vw,40px)", fontWeight: 500, margin: "14px 0 16px", color: "#f7f5f0" }}>Placeholder quotes — swap in real ones anytime.</h2>
+              <h2 style={{ fontFamily: DISPLAY, fontSize: "clamp(28px,4vw,40px)", fontWeight: 500, margin: "14px 0 16px", color: "#f7f5f0" }}>Feedback from people I have worked with.</h2>
             </div>
             <div className="three-grid" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px,1fr))", gap: 28 }}>
               {testimonials.map((t, i) => (
@@ -404,7 +407,7 @@ export default function Home() {
           <div className="three-grid" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px,1fr))", gap: 28 }}>
             {pricing.map((p) => (
               <div key={p[0]} style={{ border: p[2] ? `1px solid ${GOLD}` : "1px solid rgba(255,255,255,0.1)", borderRadius: 10, padding: 36, background: p[2] ? "#171c28" : "#12161f", boxShadow: p[2] ? "0 20px 50px -15px rgba(201,162,75,0.25)" : "none" }}>
-                {p[2] && <div style={{ fontSize: 11, letterSpacing: "0.1em", color: GOLD, textTransform: "uppercase", marginBottom: 10 }}>Most popular</div>}
+                {p[2] && <div style={{ fontSize: 11, letterSpacing: "0.1em", color: GOLD, textTransform: "uppercase", marginBottom: 10 }}>Growth option</div>}
                 <h3 style={{ fontFamily: DISPLAY, fontSize: 22, color: "#f5f3ee", margin: "0 0 6px" }}>{p[0]}</h3>
                 <p style={{ fontSize: 13, color: "#8b909a", margin: "0 0 24px" }}>{p[1]}</p>
                 <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
@@ -440,9 +443,9 @@ export default function Home() {
         {/* FOOTER / CONTACT */}
         <footer id="contact" style={{ padding: "clamp(56px,9vw,110px) clamp(20px,5vw,48px) 60px", maxWidth: 1400, margin: "0 auto" }}>
           <div style={{ textAlign: "center", marginBottom: 70 }}>
-            <h2 style={{ fontFamily: DISPLAY, fontSize: "clamp(28px,5vw,44px)", fontWeight: 500, margin: "0 0 20px", color: "#f7f5f0" }}>Claim your website before it expires.</h2>
-            <p style={{ fontSize: 16, color: "#9aa4b2", margin: "0 0 36px" }}>Reply to the email that brought you here, or complete it below.</p>
-            <Link href="/websites" style={{ display: "inline-block", background: GOLD, color: "#0b0e14", padding: "18px 36px", borderRadius: 3, fontSize: 15, fontWeight: 700 }}>Complete My Website</Link>
+            <h2 style={{ fontFamily: DISPLAY, fontSize: "clamp(28px,5vw,44px)", fontWeight: 500, margin: "0 0 20px", color: "#f7f5f0" }}>What would you like to improve?</h2>
+            <p style={{ fontSize: 16, color: "#9aa4b2", margin: "0 0 36px" }}>Tell me about your website, product or automation requirement.</p>
+            <Link href="/websites" style={{ display: "inline-block", background: GOLD, color: "#0b0e14", padding: "18px 36px", borderRadius: 3, fontSize: 15, fontWeight: 700 }}>Explore website services</Link>
           </div>
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", flexWrap: "wrap", gap: 32, paddingTop: 40, borderTop: "1px solid rgba(255,255,255,0.08)" }}>
             <div>
